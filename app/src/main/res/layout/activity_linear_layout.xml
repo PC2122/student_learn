@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    LinearLayout Demo
+    Orientation: vertical stacks views top-to-bottom
+    Orientation: horizontal stacks views left-to-right
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LinearLayout (vertical)"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#E65100"
+        android:paddingBottom="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Box 1 (layout_weight=1)"
+        android:background="#FFCCBC"
+        android:padding="16dp"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:layout_margin="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Box 2 (layout_weight=2)"
+        android:background="#FFAB91"
+        android:padding="16dp"
+        android:gravity="center"
+        android:layout_weight="2"
+        android:layout_margin="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Box 3 (layout_weight=1)"
+        android:background="#FF8A65"
+        android:padding="16dp"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:layout_margin="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 layout_weight divides the space proportionally. Box 2 gets twice the space!"
+        android:textSize="12sp"
+        android:textColor="#555555"
+        android:padding="8dp"
+        android:layout_weight="0" />
+
+</LinearLayout>

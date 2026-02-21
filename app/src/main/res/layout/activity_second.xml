@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Second screen that receives data from Week4Activity -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#E8EAF6">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🎉 You reached the Second Screen!"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#283593"
+        android:gravity="center"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Message received:"
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvReceivedMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="[no message]"
+        android:textSize="18sp"
+        android:textColor="#283593"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnGoBack"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="← Go Back"
+        android:textAllCaps="false"
+        android:backgroundTint="#283593"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 Data is passed between screens using Intent.putExtra()\nand received with intent.getStringExtra()"
+        android:textSize="12sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:paddingTop="24dp" />
+
+</LinearLayout>

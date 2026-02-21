@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home Fragment Layout -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#EDE7F6">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏠"
+        android:textSize="60sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Home Fragment"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#6A1B9A"
+        android:gravity="center"
+        android:paddingTop="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This is the HomeFragment.\nIt is shown inside the FrameLayout container\nin Week5Activity."
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:gravity="center"
+        android:paddingTop="12dp" />
+
+</LinearLayout>

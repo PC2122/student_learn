@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Week 9: Networking with Retrofit -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E3F2FD"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Week 9: Networking (Retrofit)"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:gravity="center"
+        android:paddingBottom="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="API: jsonplaceholder.typicode.com/posts"
+        android:textSize="12sp"
+        android:textColor="#555555"
+        android:gravity="center"
+        android:fontFamily="monospace"
+        android:paddingBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnFetchPosts"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Fetch Posts from API 🌐"
+        android:textAllCaps="false"
+        android:backgroundTint="#1565C0"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvLoading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:gravity="center"
+        android:textColor="#1565C0"
+        android:paddingBottom="8dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/tvPosts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tap the button to fetch data from the internet."
+            android:textSize="13sp"
+            android:textColor="#333333"
+            android:background="#FFFFFF"
+            android:padding="12dp" />
+
+    </ScrollView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 Retrofit = HTTP client. Coroutines = run network calls off the main thread."
+        android:textSize="12sp"
+        android:textColor="#555555"
+        android:padding="8dp" />
+
+</LinearLayout>

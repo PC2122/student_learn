@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Week 14: Open Discussion / Wrap Up -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8F5E9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Week 14: Wrap Up &amp; Next Steps 🎓"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Congratulations on completing the course!"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔑 Key Technologies You Learned:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✅ Kotlin – Modern Android language\n✅ XML – Describing UI declaratively\n✅ Activities – App entry points\n✅ Fragments – Reusable UI components\n✅ ViewModel – Lifecycle-aware data holder\n✅ LiveData – Reactive, observable data\n✅ Room – SQLite database abstraction\n✅ Retrofit – REST API networking\n✅ MVVM – Clean architecture pattern\n✅ RecyclerView – Efficient scrollable lists\n✅ Permissions – Runtime security model"
+            android:textSize="13sp"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp"
+            android:textColor="#333333" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📚 What to Learn Next:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚀 Jetpack Compose – Modern declarative UI\n🔥 Firebase – Real-time DB, Auth, Push Notifications\n💉 Hilt – Dependency Injection\n🧭 Navigation Component – Type-safe navigation\n🧪 Unit Testing – JUnit, Mockito\n📦 Clean Architecture – Scalable code structure"
+            android:textSize="13sp"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp"
+            android:textColor="#333333" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌐 Useful Links:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• developer.android.com → Official docs\n• kotlinlang.org → Kotlin docs\n• github.com → Find open source projects\n• stackoverflow.com → Ask questions\n• medium.com/androiddevelopers → Engineering blog"
+            android:textSize="13sp"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="20dp"
+            android:textColor="#333333" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎉 Great job completing the Android Development Course!\nKeep building, keep learning!"
+            android:textSize="15sp"
+            android:textColor="#1B5E20"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:background="#C8E6C9" />
+
+    </LinearLayout>
+</ScrollView>

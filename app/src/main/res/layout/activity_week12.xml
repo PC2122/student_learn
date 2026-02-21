@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Week 12: Permissions and Security -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8EAF6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Week 12: Permissions &amp; Security"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#283593"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Since Android 6.0+, dangerous permissions must be requested at runtime — the user decides to allow or deny."
+            android:textSize="13sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- Permission types info -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Permission Types:\n• Normal: granted automatically (INTERNET)\n• Dangerous: user must grant (CAMERA, LOCATION)"
+            android:textSize="13sp"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:textColor="#333333" />
+
+        <!-- Status display -->
+        <TextView
+            android:id="@+id/tvPermissionStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Permissions not checked yet."
+            android:textSize="14sp"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"
+            android:textColor="#333333" />
+
+        <Button
+            android:id="@+id/btnRequestCamera"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="📷  Request Camera Permission"
+            android:textAllCaps="false"
+            android:backgroundTint="#283593"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnRequestLocation"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="📍  Request Location Permission"
+            android:textAllCaps="false"
+            android:backgroundTint="#283593"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnCheckPermissions"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="✅  Check Current Permissions"
+            android:textAllCaps="false"
+            android:backgroundTint="#1B5E20"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 Best Practice:\n1. Declare permissions in AndroidManifest.xml\n2. Check if granted before using the feature\n3. Request permission if not granted\n4. Handle the user's response in onRequestPermissionsResult()"
+            android:textSize="12sp"
+            android:textColor="#333333"
+            android:background="#C5CAE9"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>

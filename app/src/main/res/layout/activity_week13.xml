@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Week 13: Submission / Review - Summary of all weeks -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0F2F1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Week 13: Review Checklist ✅"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#004D40"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Review what you have learned across all weeks:"
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Week 1 - Introduction ✅\n• Activity, Toast, Button click\n\nWeek 2 - Lifecycle ✅\n• onCreate / onStart / onResume / onPause / onStop / onDestroy\n\nWeek 3 - Layouts ✅\n• LinearLayout, ConstraintLayout, RelativeLayout\n\nWeek 4 - Intents ✅\n• Explicit &amp; Implicit Intents, putExtra / getExtra\n\nWeek 5 - Fragments ✅\n• FragmentManager, FragmentTransaction, FrameLayout\n\nWeek 6 - ViewModel/LiveData ✅\n• MutableLiveData, observe(), survives rotation\n\nWeek 7 - Review/Midterm ✅\n• Quiz covering Weeks 1–6\n\nWeek 8 - MVVM Architecture ✅\n• Model → Repository → ViewModel → View\n\nWeek 9 - Networking ✅\n• Retrofit, Coroutines, suspend, viewModelScope\n\nWeek 10 - RecyclerView ✅\n• Adapter, ViewHolder, LayoutManager\n\nWeek 11 - Room Database ✅\n• @Entity, @Dao, @Database, LiveData, ViewModel\n\nWeek 12 - Permissions ✅\n• checkSelfPermission, requestPermissions, onRequestPermissionsResult"
+            android:textSize="13sp"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:textColor="#333333"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnBackToHome"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="🏠 Back to Home Menu"
+            android:textAllCaps="false"
+            android:backgroundTint="#00695C" />
+
+    </LinearLayout>
+</ScrollView>

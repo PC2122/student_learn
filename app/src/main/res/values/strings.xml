@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Android Course</string>
+    <string name="week1_title">Week 1: Introduction to Android</string>
+    <string name="week2_title">Week 2: Activity Lifecycle</string>
+    <string name="week3_title">Week 3: Layouts</string>
+    <string name="week4_title">Week 4: Intents &amp; Navigation</string>
+    <string name="week5_title">Week 5: Fragments</string>
+    <string name="week6_title">Week 6: ViewModel &amp; LiveData</string>
+    <string name="week7_title">Week 7: Midterm Review</string>
+    <string name="week8_title">Week 8: Architecture / MVVM</string>
+    <string name="week9_title">Week 9: Networking in Android</string>
+    <string name="week10_title">Week 10: RecyclerView &amp; Adapters</string>
+    <string name="week11_title">Week 11: Data Storage (Room DB)</string>
+    <string name="week12_title">Week 12: Permissions &amp; Security</string>
+    <string name="week13_title">Week 13: Review</string>
+    <string name="week14_title">Week 14: Wrap Up</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Week 5: Fragment host activity with FrameLayout + 2 buttons -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3E5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Week 5: Fragments"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#6A1B9A"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <!-- FrameLayout is the container where fragments are shown -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:layout_margin="12dp" />
+
+    <!-- Bottom navigation buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="🏠 Home"
+            android:textAllCaps="false"
+            android:backgroundTint="#6A1B9A"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnProfile"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="👤 Profile"
+            android:textAllCaps="false"
+            android:backgroundTint="#6A1B9A"
+            android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 Fragments are reusable UI pieces. The FrameLayout above shows different fragments when you tap the buttons."
+        android:textSize="12sp"
+        android:textColor="#555555"
+        android:gravity="center"
+        android:padding="8dp" />
+
+</LinearLayout>

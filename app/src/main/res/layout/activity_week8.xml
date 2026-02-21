@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    WEEK 8: Architecture / MVVM
+    Demonstrates: Model, Repository, ViewModel, View (clean MVVM)
+    Simple user profile example
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8F5E9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Week 8: MVVM Architecture"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <!-- MVVM diagram -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View ↔ ViewModel ↔ Repository ↔ Model\n\nView: This Activity (shows data)\nViewModel: UserViewModel (business logic)\nRepository: UserRepository (data source)\nModel: User data class"
+            android:textSize="13sp"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:textColor="#333333"
+            android:fontFamily="monospace" />
+
+        <!-- User input form -->
+        <EditText
+            android:id="@+id/etFirstName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="First Name"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etLastName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Last Name"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Age"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnSaveUser"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Save User (via ViewModel)"
+            android:textAllCaps="false"
+            android:backgroundTint="#2E7D32"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Result card -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saved User Profile:"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvUserProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No user saved yet."
+            android:textSize="14sp"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:textColor="#333333"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 MVVM separates concerns:\n• Model = data structure\n• Repository = where data comes from\n• ViewModel = prepares data for the View\n• View = only displays data, no business logic"
+            android:textSize="12sp"
+            android:textColor="#555555"
+            android:padding="10dp"
+            android:background="#C8E6C9" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    WEEK 2: Activities and Lifecycle Management
+    Topics: onCreate, onStart, onResume, onPause, onStop, onDestroy, onRestart
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#E8F5E9">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Week 2: Activity Lifecycle"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Watch the log below — it shows\nwhich lifecycle method is called!"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:textColor="#555555"
+        android:paddingBottom="12dp" />
+
+    <!-- Lifecycle diagram info -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lifecycle Order:\nonCreate → onStart → onResume\n[App Visible &amp; Running]\nonPause → onStop → onDestroy"
+        android:textSize="13sp"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"
+        android:textColor="#333333" />
+
+    <!-- Log output box -->
+    <TextView
+        android:id="@+id/tvLifecycleLog"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="[Lifecycle log will appear here]\n"
+        android:textSize="13sp"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:textColor="#1B5E20"
+        android:fontFamily="monospace"
+        android:scrollbars="vertical"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnClearLog"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Clear Log"
+        android:textAllCaps="false"
+        android:backgroundTint="#2E7D32" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 Press Home button and come back to see onPause/onResume!"
+        android:textSize="12sp"
+        android:textColor="#555555"
+        android:gravity="center"
+        android:paddingTop="8dp" />
+
+</LinearLayout>

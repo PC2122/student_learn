@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permissions for Week 9 (Networking) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Permissions for Week 12 (Camera and Location) -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AndroidCourse">
+
+        <!-- Home Menu (Launcher) -->
+        <activity
+            android:name=".HomeMenuActivity"
+            android:exported="true"
+            android:label="Android Course">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Week 1: Introduction -->
+        <activity android:name=".week1.Week1Activity" android:label="Week 1 - Intro to Android" />
+
+        <!-- Week 2: Activity Lifecycle -->
+        <activity android:name=".week2.Week2Activity" android:label="Week 2 - Activity Lifecycle" />
+
+        <!-- Week 3: Layouts -->
+        <activity android:name=".week3.Week3Activity" android:label="Week 3 - Layouts" />
+        <activity android:name=".week3.LinearLayoutActivity" android:label="LinearLayout Demo" />
+        <activity android:name=".week3.ConstraintLayoutActivity" android:label="ConstraintLayout Demo" />
+        <activity android:name=".week3.RelativeLayoutActivity" android:label="RelativeLayout Demo" />
+
+        <!-- Week 4: Intents -->
+        <activity android:name=".week4.Week4Activity" android:label="Week 4 - Intents" />
+        <activity android:name=".week4.SecondActivity" android:label="Second Screen" />
+
+        <!-- Week 5: Fragments -->
+        <activity android:name=".week5.Week5Activity" android:label="Week 5 - Fragments" />
+
+        <!-- Week 6: ViewModel/LiveData -->
+        <activity android:name=".week6.Week6Activity" android:label="Week 6 - ViewModel and LiveData" />
+
+        <!-- Week 7: Midterm Review -->
+        <activity android:name=".week7.Week7Activity" android:label="Week 7 - Midterm Review" />
+
+        <!-- Week 8: MVVM Architecture -->
+        <activity android:name=".week8.Week8Activity" android:label="Week 8 - MVVM Architecture" />
+
+        <!-- Week 9: Networking -->
+        <activity android:name=".week9.Week9Activity" android:label="Week 9 - Networking" />
+
+        <!-- Week 10: RecyclerView -->
+        <activity android:name=".week10.Week10Activity" android:label="Week 10 - RecyclerView" />
+
+        <!-- Week 11: Data Storage -->
+        <activity android:name=".week11.Week11Activity" android:label="Week 11 - Room Database" />
+
+        <!-- Week 12: Permissions -->
+        <activity android:name=".week12.Week12Activity" android:label="Week 12 - Permissions" />
+
+        <!-- Week 13: Review -->
+        <activity android:name=".week13.Week13Activity" android:label="Week 13 - Review" />
+
+        <!-- Week 14: Open Discussion -->
+        <activity android:name=".week14.Week14Activity" android:label="Week 14 - Wrap Up" />
+
+    </application>
+
+</manifest>

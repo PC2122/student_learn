@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    WEEK 3: Layouts - Chooser Screen
+    Topics: LinearLayout, ConstraintLayout, RelativeLayout
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FFF3E0">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Week 3: Layouts"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#E65100"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Choose a layout type to see a demo:"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:textColor="#555555"
+        android:paddingBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnLinear"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="14dp"
+        android:text="📏  LinearLayout Demo"
+        android:textAllCaps="false"
+        android:backgroundTint="#E65100" />
+
+    <Button
+        android:id="@+id/btnConstraint"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="14dp"
+        android:text="🔗  ConstraintLayout Demo"
+        android:textAllCaps="false"
+        android:backgroundTint="#E65100" />
+
+    <Button
+        android:id="@+id/btnRelative"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="24dp"
+        android:text="📐  RelativeLayout Demo"
+        android:textAllCaps="false"
+        android:backgroundTint="#E65100" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 Tip:\nLinearLayout → stacks views in a row or column\nConstraintLayout → positions views relative to each other\nRelativeLayout → aligns views to parent or siblings"
+        android:textSize="12sp"
+        android:textColor="#666666"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:gravity="start" />
+
+</LinearLayout>

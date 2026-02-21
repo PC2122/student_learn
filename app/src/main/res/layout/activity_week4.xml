@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    WEEK 4: Intents and Navigation
+    Explicit Intent: Open a specific Activity
+    Implicit Intent: Open external app (browser, email, phone)
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8EAF6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Week 4: Intents &amp; Navigation"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#283593"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="An Intent is a message that lets you move between screens or open other apps."
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- Section: Explicit Intent -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📌 Explicit Intent (screen to screen)"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#283593"
+            android:paddingBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Type a message to send to next screen"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnGoToSecond"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Go to Second Screen →"
+            android:textAllCaps="false"
+            android:backgroundTint="#283593"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Section: Implicit Intent -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌐 Implicit Intent (open other apps)"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#283593"
+            android:paddingBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnOpenBrowser"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="🌍  Open Browser"
+            android:textAllCaps="false"
+            android:backgroundTint="#1565C0"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnSendEmail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="✉️  Send Email"
+            android:textAllCaps="false"
+            android:backgroundTint="#1565C0"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnDialPhone"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="📞  Dial Phone"
+            android:textAllCaps="false"
+            android:backgroundTint="#1565C0"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 Explicit Intent → you specify the exact class to open\nImplicit Intent → Android finds the best app to handle the action"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:background="#FFFFFF"
+            android:padding="10dp" />
+
+    </LinearLayout>
+</ScrollView>

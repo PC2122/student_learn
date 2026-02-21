@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    WEEK 7: Midterm Review Quiz
+    Multiple choice quiz covering weeks 1–6
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Week 7: Midterm Review 📝"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E65100"
+            android:gravity="center"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Test your knowledge from Weeks 1–6!"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:textColor="#555555"
+            android:paddingBottom="20dp" />
+
+        <!-- Score display -->
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Score: 0 / 3"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#E65100"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- Q1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q1: What is the entry point of an Android app?"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgQ1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp">
+
+            <RadioButton android:id="@+id/rbQ1A" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="A. Fragment" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ1B" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="B. Activity" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ1C" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="C. Service" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ1D" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="D. ViewModel" android:padding="6dp"/>
+        </RadioGroup>
+
+        <!-- Q2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q2: Which lifecycle method is called when the Activity becomes visible?"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgQ2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp">
+
+            <RadioButton android:id="@+id/rbQ2A" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="A. onCreate()" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ2B" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="B. onStart()" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ2C" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="C. onResume()" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ2D" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="D. onPause()" android:padding="6dp"/>
+        </RadioGroup>
+
+        <!-- Q3 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q3: What does LiveData do in the MVVM pattern?"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgQ3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="20dp">
+
+            <RadioButton android:id="@+id/rbQ3A" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="A. Stores data in a database" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ3B" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="B. Sends network requests" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ3C" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="C. Holds lifecycle-aware observable data" android:padding="6dp"/>
+            <RadioButton android:id="@+id/rbQ3D" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="D. Inflates XML layouts" android:padding="6dp"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Submit Answers ✅"
+            android:textAllCaps="false"
+            android:backgroundTint="#E65100"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnRetry"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Try Again 🔄"
+            android:textAllCaps="false"
+            android:backgroundTint="#455A64"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>
